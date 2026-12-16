@@ -1,0 +1,18 @@
+{
+  "version": "2.0",
+  "extensionBundle": {
+    "id": "Microsoft.Azure.Functions.ExtensionBundle",
+    "version": "[4.0.0, 5.0.0)"
+  },
+  "extensions": {
+    "durableTask": {
+      "hubName": "HelloMinuteHub"
+    }
+  },
+  "logging": {
+    "logLevel": {
+      "default": "Information",
+      "Function.HelloActivity.User": "Information"
+    }
+  }
+}
